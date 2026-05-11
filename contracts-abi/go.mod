@@ -1,6 +1,6 @@
 module github.com/primev/mev-commit/contracts-abi
 
-go 1.23
+go 1.24
 
 require github.com/ethereum/go-ethereum v1.14.11
 
@@ -46,6 +46,6 @@ require (
 	golang.org/x/crypto v0.26.0 // indirect
 	golang.org/x/exp v0.0.0-20240719175910-8a7402abbf56 // indirect
 	golang.org/x/sync v0.8.0 // indirect
-	golang.org/x/sys v0.26.0 // indirect
+	golang.org/x/sys v0.30.0 // indirect
 	rsc.io/tmplfunc v0.0.3 // indirect
 )
