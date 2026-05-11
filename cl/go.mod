@@ -1,6 +1,6 @@
 module github.com/primev/mev-commit/cl
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/go-redis/redismock/v9 v9.2.0
@@ -55,6 +55,7 @@ require (
 	github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1 // indirect
 	golang.org/x/mod v0.19.0 // indirect
 	golang.org/x/sync v0.8.0 // indirect
+	golang.org/x/time v0.15.0 // indirect
 	rsc.io/tmplfunc v0.0.3 // indirect
 )
 

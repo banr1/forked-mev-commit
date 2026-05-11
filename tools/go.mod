@@ -1,8 +1,6 @@
 module github.com/primev/mev-commit/tools
 
-go 1.23
-
-toolchain go1.23.0
+go 1.25.0
 
 require (
 	github.com/cloudflare/circl v1.5.0
