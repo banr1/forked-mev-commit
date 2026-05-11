@@ -1,6 +1,6 @@
 module github.com/primev/mev-commit/testing
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/armon/go-radix v1.0.0
